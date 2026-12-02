@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero → audio.cpp Read Aloud",
+  "version": "0.1.0",
+  "description": "Read the text selected in the Zotero reader aloud with a text-to-speech model served by a local audio.cpp server, streaming the audio as it is generated.",
+  "author": "gulubao",
+  "homepage_url": "https://github.com/gulubao/zotero-audiocpp-reader",
+  "applications": {
+    "zotero": {
+      "id": "zotero-audiocpp-reader@gulubao.github.io",
+      "update_url": "https://github.com/gulubao/zotero-audiocpp-reader/releases/latest/download/update.json",
+      "strict_min_version": "8.0",
+      "strict_max_version": "11.*"
+    }
+  }
+}

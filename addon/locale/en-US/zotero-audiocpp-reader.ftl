@@ -1,0 +1,13 @@
+audiocpp-reader-read = Read aloud with audio.cpp
+audiocpp-reader-stop = Stop audio.cpp reading
+audiocpp-reader-headline = audio.cpp Read Aloud
+audiocpp-reader-failed = Reading aloud failed.
+audiocpp-reader-prefs-label = audio.cpp Read Aloud
+audiocpp-reader-prefs-server-heading = audio.cpp server address
+audiocpp-reader-prefs-server-description = The address of the local audiocpp_server, without a trailing slash, for example http://127.0.0.1:8080.
+audiocpp-reader-prefs-model-heading = Text-to-speech model
+audiocpp-reader-prefs-model-description = The list shows the text-to-speech models in the server's /v1/models.
+audiocpp-reader-prefs-options-description = The model's request options (a JSON object), sent as the request's options field. Built-in English voices of Ming-3.0-tts: US_Emma, UK_Charlotte (female), US_James, UK_George (male). Enter {"{"}{"}"} when the model needs no options.
+audiocpp-reader-prefs-checking = Synthesizing a phrase with this model to check the settings…
+audiocpp-reader-prefs-ready = The settings work. This model's sample rate is { $rate } Hz.
+audiocpp-reader-prefs-failed = The settings do not work: { $message }

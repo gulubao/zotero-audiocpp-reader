@@ -1,0 +1,13 @@
+audiocpp-reader-read = 用 audio.cpp 朗读
+audiocpp-reader-stop = 停止 audio.cpp 朗读
+audiocpp-reader-headline = audio.cpp 朗读
+audiocpp-reader-failed = 朗读失败。
+audiocpp-reader-prefs-label = audio.cpp 朗读
+audiocpp-reader-prefs-server-heading = audio.cpp 服务地址
+audiocpp-reader-prefs-server-description = 本机 audiocpp_server 的地址, 末尾不加斜杠, 例如 http://127.0.0.1:8080。
+audiocpp-reader-prefs-model-heading = 语音合成模型
+audiocpp-reader-prefs-model-description = 列表来自该服务的 /v1/models 中的文本转语音模型。
+audiocpp-reader-prefs-options-description = 该模型的请求选项 (JSON 对象), 作为请求的 options 字段发送。Ming-3.0-tts 的内置英文音色: US_Emma、UK_Charlotte (女声), US_James、UK_George (男声)。不需要选项时填 {"{"}{"}"}。
+audiocpp-reader-prefs-checking = 正在用该模型合成一句话以检查设置…
+audiocpp-reader-prefs-ready = 设置可用。该模型的采样率为 { $rate } Hz。
+audiocpp-reader-prefs-failed = 设置不可用: { $message }

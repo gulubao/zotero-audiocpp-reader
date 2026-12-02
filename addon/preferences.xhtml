@@ -1,0 +1,20 @@
+<linkset>
+  <html:link rel="localization" href="zotero-audiocpp-reader.ftl"/>
+</linkset>
+<vbox id="audiocpp-reader-prefs" onload="Zotero.AudioCppReader.attachPreferences(window)">
+  <groupbox>
+    <label><html:h2 data-l10n-id="audiocpp-reader-prefs-server-heading"/></label>
+    <label data-l10n-id="audiocpp-reader-prefs-server-description"/>
+    <html:input id="audiocpp-reader-server" type="text" preference="extensions.zotero-audiocpp-reader.server"/>
+  </groupbox>
+  <groupbox>
+    <label><html:h2 data-l10n-id="audiocpp-reader-prefs-model-heading"/></label>
+    <label data-l10n-id="audiocpp-reader-prefs-model-description"/>
+    <menulist id="audiocpp-reader-model" preference="extensions.zotero-audiocpp-reader.model" native="true">
+      <menupopup/>
+    </menulist>
+    <label data-l10n-id="audiocpp-reader-prefs-options-description"/>
+    <html:textarea id="audiocpp-reader-options" rows="3" preference="extensions.zotero-audiocpp-reader.options"/>
+    <html:p id="audiocpp-reader-status"/>
+  </groupbox>
+</vbox>
