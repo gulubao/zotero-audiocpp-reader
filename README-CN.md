@@ -28,4 +28,8 @@ Zotero 阅读器选区 ──▶ 插件 ──POST /v1/audio/speech──▶ aud
 | audio.cpp | 运行中的 `audiocpp_server`, 至少加载一个文本转语音模型, 且以 `--mode streaming` 启动 |
 | 构建插件 | [`uv`](https://docs.astral.sh/uv/) 与 Python 3.10 或更高版本 (只用标准库) |
 
+## 发布与自动更新
+
+每次 push 到 `main` 都会运行 [.github/workflows/release.yml](.github/workflows/release.yml): 若 `addon/manifest.json` 中的版本号还没有对应的 release, 就用 `scripts/build.py` 构建 `.xpi` 与 `update.json`, 发布为 release `v<版本号>`。Zotero 从最新 release 读取 `update.json`, 因此只要提高 `addon/manifest.json` 的版本号并 push, 已安装的插件就会收到更新。插件可从 [Releases](https://github.com/gulubao/zotero-audiocpp-reader/releases) 下载。
+
 安装见 [INSTALL.md](INSTALL.md), 使用与设置见 [RUN.md](RUN.md)。

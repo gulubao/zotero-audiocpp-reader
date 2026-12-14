@@ -30,4 +30,12 @@ female voice `US_Emma`.
 | audio.cpp | A running `audiocpp_server` started with `--mode streaming` and at least one text-to-speech model |
 | Building the plugin | [`uv`](https://docs.astral.sh/uv/) and Python 3.10 or later (standard library only) |
 
+## Releases and automatic updates
+
+Every push to `main` runs [.github/workflows/release.yml](.github/workflows/release.yml). If no release exists yet
+for the version in `addon/manifest.json`, the workflow builds the `.xpi` and `update.json` with `scripts/build.py`
+and publishes them as release `v<version>`. Zotero reads `update.json` from the latest release, so raising the
+version in `addon/manifest.json` and pushing is enough to deliver an update. Download the plugin from
+[Releases](https://github.com/gulubao/zotero-audiocpp-reader/releases).
+
 See [INSTALL.md](INSTALL.md) to install and [RUN.md](RUN.md) to use and configure the plugin.
